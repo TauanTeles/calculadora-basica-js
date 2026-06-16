@@ -1,0 +1,7 @@
+A ideia era construir uma calculadora basica e isso foi feito,
+é incrível como até o basico consegue nos ensinar algo.
+eu poderia ter criado uma calculadora ainda mais simples que roda-se só no console.
+mas a ideia é evoluir não só em javascript mas em CSS e html tmb.
+
+detalhe para o sombreamento que coloquei quando passamos o mouse em cima das teclas, é simples mas achei muito maneiro kkk
+utilizei a função nativa eval() para converter textos em operações, dessa forma eu evito varios if´s e elses
